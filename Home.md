@@ -9,3 +9,7 @@
 cd c:\mydata\myfndata
 ```
 
+* 다음 명령어 실행
+```
+ren *.xls *.xlsx
+```
